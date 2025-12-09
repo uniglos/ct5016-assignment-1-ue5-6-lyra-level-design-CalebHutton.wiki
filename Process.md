@@ -12,18 +12,26 @@
 
 # Floor Plan Iterations
 ## 1st Iteration
-<img width="765" height="431" alt="Screenshot 2025-12-09 at 3 33 03 PM" src="https://github.com/user-attachments/assets/208ae96b-a51f-42ce-a192-712dd41cb2fa" />
+<img width="765" height="431" alt="Screenshot 2025-12-09 at 4 28 59 PM" src="https://github.com/user-attachments/assets/21f6a495-58c8-43ab-b84c-29b2c221ab9f" />
 
-this is why it didn't work blah blah
+- premature concept
+- only had 2 control points
+- too much focus on one control point (school yard)
+- only one direction after spawn (classrooms)
 
 ## 2nd Iteration
-<img width="765" height="431" alt="Screenshot 2025-12-09 at 3 35 02 PM" src="https://github.com/user-attachments/assets/16715c26-9d8c-4c88-8411-cb953153e0eb" />
+<img width="765" height="431" alt="Screenshot 2025-12-09 at 4 19 45 PM" src="https://github.com/user-attachments/assets/d51258ba-a8f7-4c54-b24f-fa347fa73e36" />
 <img width="765" height="431" alt="Screenshot 2025-12-09 at 3 35 25 PM" src="https://github.com/user-attachments/assets/73d9920e-6073-4ce8-b2ef-5a54b3b515e8" />
 
-this is why it didn't work blah blah
+> White squares: (capture points) - Yellow squares: (jump pads) - Green squares: (health pickup specific rooms) - Red squares: (weapon pickup specific rooms) - Orange squares: (drop down from 2nd/F) - Blue squares: (vantage point)
 
-## 3rd Iteration
-<img width="765" height="431" alt="Screenshot 2025-12-09 at 3 35 43 PM" src="https://github.com/user-attachments/assets/d4a3301a-3537-4c6b-b0c4-04cf3baf379b" />
+- a lot more loops (increased chance of encounters)
+- equally allocated focus to each capture point
+- takes more advantage of the 2nd/F
+- less restraint on direction after spawn
+
+## Final Iteration
+<img width="765" height="431" alt="Screenshot 2025-12-09 at 4 19 58 PM" src="https://github.com/user-attachments/assets/e3f30dc5-03d1-4125-8b6f-331b5db8bd0a" />
 <img width="765" height="431" alt="Screenshot 2025-12-09 at 3 35 55 PM" src="https://github.com/user-attachments/assets/f7b9b141-bf61-4b12-9be8-022fef342958" />
 
 this is why it didn't work blah blah
