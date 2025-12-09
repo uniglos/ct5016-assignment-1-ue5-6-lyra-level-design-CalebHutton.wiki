@@ -1,4 +1,4 @@
-[text](url)# Concept Inspiration
+# Concept Inspiration
 - Mars Attack!
 - F.E.A.R. 2: Project Origin
 - Life is Strange
