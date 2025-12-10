@@ -50,6 +50,14 @@ added as a barrier to discourage players from venturing further away from the en
 
 - used as cover in the gymnasium
 
+# Library
+
+## Bookshelf
+
+<img width="744" height="374" alt="Screenshot 2025-12-10 at 4 18 36 PM" src="https://github.com/user-attachments/assets/41e0bde0-1c74-4998-917d-5cde4efaf65a" />
+
+- Added partial as decor and used for cover in the library
+
 # Corridor / Classroom
 
 ## Locker
@@ -64,11 +72,3 @@ added as a barrier to discourage players from venturing further away from the en
 <img width="726" height="391" alt="Screenshot 2025-12-10 at 4 08 04 PM" src="https://github.com/user-attachments/assets/f1ed2771-d6a8-4186-80fd-d4a63d6b4f9f" />
 
 - added as more clutter in classrooms
-
-# Library
-
-## Bookshelf
-
-<img width="744" height="374" alt="Screenshot 2025-12-10 at 4 18 36 PM" src="https://github.com/user-attachments/assets/41e0bde0-1c74-4998-917d-5cde4efaf65a" />
-
-- Added partial as decor and used for cover in the library
