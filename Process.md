@@ -9,6 +9,8 @@
 <img width="521" height="351" alt="image" src="https://github.com/user-attachments/assets/a2bd978e-c931-4860-98bc-19c873468c38" />
 <img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/124403c4-533f-46f4-a1f3-3de5b266a2ef" />
 <img width="591" height="421" alt="Screenshot 2025-12-09 at 1 23 03 AM" src="https://github.com/user-attachments/assets/fb63157a-dd79-41ed-a604-c76ee8b97ad6" />
+<img width="400" height="164" alt="image" src="https://github.com/user-attachments/assets/eada5e28-ae9d-4158-9819-09b539ede3e5" />
+<img width="976" height="549" alt="image" src="https://github.com/user-attachments/assets/d48a9e51-55d9-469d-8e7f-d3b5d9c5f577" />
 
 # Floor Plan Iterations
 ## 1st Iteration
@@ -34,4 +36,5 @@
 <img width="765" height="431" alt="Screenshot 2025-12-09 at 4 19 58 PM" src="https://github.com/user-attachments/assets/e3f30dc5-03d1-4125-8b6f-331b5db8bd0a" />
 <img width="765" height="431" alt="Screenshot 2025-12-09 at 3 35 55 PM" src="https://github.com/user-attachments/assets/f7b9b141-bf61-4b12-9be8-022fef342958" />
 
-this is why it didn't work blah blah
+- Removed Canteen; unnecessary encounter room
+- Removed blue vantage point; there are already two vantage points from the 2nd/F
