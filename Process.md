@@ -38,3 +38,36 @@
 
 - Removed Canteen; unnecessary encounter room
 - Removed blue vantage point; there are already two vantage points from the 2nd/F
+
+# Play-testing/Feedback
+### Were there enough health/weapon spawns? If no, where would you place more?
+
+Responses:
+- put more in gymnasium and classrooms
+- amount was fine, but a little out of the way
+- needs more variety in weapons
+
+Changes Implemented:
+- added a few pickups out in the open in every room
+- added both shotguns and rifles
+
+### What was your least favourite part?
+
+Responses:
+- combat outside near the flag
+- outside felt very empty
+
+Changes Implemented:
+- created a few static meshes for cover outside
+
+### If you could change something about the level what would it be?
+
+Responses:
+- add more clutter
+- make the outside a more important part of the level
+- add more cover in the corridors
+
+Changes Implemented:
+- created a number of static meshes for each room
+- added UFOs and physics volumes outside to match the theme
+- added fallen over lockers as cover in the corridors
