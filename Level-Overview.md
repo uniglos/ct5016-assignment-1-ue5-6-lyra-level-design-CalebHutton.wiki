@@ -23,7 +23,9 @@
 ## Classrooms
 
 <img width="765" height="317" alt="Screenshot 2025-12-10 at 7 59 06 PM" src="https://github.com/user-attachments/assets/407f53a9-5d6a-4c8b-9739-8d73e42a9b14" />
+
 > Spawn Point
+
 <img width="765" height="431" alt="Screenshot 2025-12-10 at 8 00 26 PM" src="https://github.com/user-attachments/assets/4f9c6e30-a331-4545-b043-a8cfb1508f2c" />
 
 
