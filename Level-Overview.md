@@ -2,42 +2,33 @@
 
 ## School Yard
 
-<img width="1711" height="1205" alt="Screenshot 2025-12-09 193319" src="https://github.com/user-attachments/assets/a34cb0a1-ae0b-4ab7-85aa-86b3075f9054" />
-<img width="1716" height="1207" alt="Screenshot 2025-12-09 193351" src="https://github.com/user-attachments/assets/6b83dc87-835a-4363-af07-2f3cfc254523" />
+<img width="758" height="283" alt="Screenshot 2025-12-10 at 7 48 47 PM" src="https://github.com/user-attachments/assets/8542d651-6a0a-4f3c-a4d1-2c19ca2009f0" />
 
 ## Gymnasium
 
-<img width="3440" height="1440" alt="Screenshot 2025-12-09 191835" src="https://github.com/user-attachments/assets/2bd7ab27-ad88-4b1c-bf2e-e2903b6d6b00" />
+<img width="765" height="324" alt="Screenshot 2025-12-10 at 7 49 59 PM" src="https://github.com/user-attachments/assets/6c3297fd-589f-4fc0-bc77-81e600907e98" />
 
 ## Library
 
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192751" src="https://github.com/user-attachments/assets/795bda92-f593-4c95-b3e7-0f86e8415c70" />
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192855" src="https://github.com/user-attachments/assets/ed352762-d493-40c4-b31a-6b22f8db60d8" />
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192815" src="https://github.com/user-attachments/assets/59f962a6-64c4-457b-9687-45d34ac62fc6" />
+<img width="695" height="289" alt="Screenshot 2025-12-10 at 7 52 37 PM" src="https://github.com/user-attachments/assets/0a20f374-cd10-4390-9ea9-8aed92224eff" />
 
 # Encounter Areas
 
 ## Corridors
 
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192001" src="https://github.com/user-attachments/assets/a0cb02ab-b793-43a3-bc87-148a8d0aae79" />
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192023" src="https://github.com/user-attachments/assets/30f8e300-afed-47a8-ab05-1a6b232c52f4" />
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192549" src="https://github.com/user-attachments/assets/59e67500-14d5-484e-a8d0-2668b30bb58e" />
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192638" src="https://github.com/user-attachments/assets/e1bf84d8-83fd-4ac6-8b5d-10376653d805" />
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192914" src="https://github.com/user-attachments/assets/48fc5cb3-a673-42de-9072-4241cf84ec04" />
+<img width="688" height="393" alt="Screenshot 2025-12-10 at 7 55 45 PM" src="https://github.com/user-attachments/assets/2c39912d-0b96-4c39-9a66-267fff6b77bf" />
+<img width="743" height="238" alt="Screenshot 2025-12-10 at 7 57 10 PM" src="https://github.com/user-attachments/assets/d5297650-71c9-418d-bd8f-8ee65e8aa0e2" />
+
 
 ## Classrooms
 
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192512" src="https://github.com/user-attachments/assets/5d03a5bc-8e56-46f1-90e7-a5bd4e55c4c7" />
+<img width="765" height="317" alt="Screenshot 2025-12-10 at 7 59 06 PM" src="https://github.com/user-attachments/assets/407f53a9-5d6a-4c8b-9739-8d73e42a9b14" />
 > Spawn Point
+<img width="765" height="431" alt="Screenshot 2025-12-10 at 8 00 26 PM" src="https://github.com/user-attachments/assets/4f9c6e30-a331-4545-b043-a8cfb1508f2c" />
 
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192712" src="https://github.com/user-attachments/assets/78140e8f-5d25-4f29-8d06-4af5b1c56239" />
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192142" src="https://github.com/user-attachments/assets/d009236d-3d30-4a10-aec9-78433b976347" />
 
 # Pick-up Focused Rooms
 
 ## Bathrooms
 
-<img width="3440" height="1400" alt="Screenshot 2025-12-09 192417" src="https://github.com/user-attachments/assets/324af2c3-0e86-40fe-b8b6-b5e7a1b4dea1" />
-<img width="1721" height="1213" alt="Screenshot 2025-12-09 193221" src="https://github.com/user-attachments/assets/090dadda-be57-45d7-94bc-1c058510454c" />
-
-
+<img width="379" height="412" alt="Screenshot 2025-12-10 at 8 01 47 PM" src="https://github.com/user-attachments/assets/fab13ca3-c91c-41c9-ac2c-25567759d5ee" />
